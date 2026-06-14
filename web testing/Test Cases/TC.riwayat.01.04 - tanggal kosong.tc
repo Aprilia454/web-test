@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC.riwayat.01.04 - tanggal kosong</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1157994e-cdba-4dc4-abdc-b599f7a90012</testCaseGuid>
+</TestCaseEntity>
